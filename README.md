@@ -1,66 +1,152 @@
-<h1 align="center">👋 Hey there, I'm <span style="color:#38B2AC;">Yxxhixx</span></h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Yahia Ouali, full-stack engineer and founder of Yotech+. I build and run payment and top-up platforms, a ride-hailing super-app, e-commerce for all 58 wilayas and B2B APIs." src="assets/banner-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <em>💤 "Dreaming of code that runs itself..."</em>
+<p>
+  <a href="https://www.dzairverse.com"><img src="https://img.shields.io/badge/dzairverse.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: dzairverse.com"></a>
+  <a href="https://www.linkedin.com/in/seddikouali"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:yahiaseddikouali@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-new_projects-1C75F7?style=flat-square" alt="Open to new projects">
 </p>
 
+I'm a full-stack engineer in Algeria and the founder of **Yotech+** (formerly Dzairverse). I take products from a blank page to production, then keep them running: the backend, the iOS and Android apps, the admin panels, the payment integrations and the servers underneath.
+
+- **10+ products in production** across fintech, mobility, e-commerce and B2B, serving customers in 3 countries.
+- **Systems that move real money:** top-ups, wallets, wholesale balances and payment gateways (CIB, EDAHABIA, OCPay).
+- **Built for the Algerian market:** Arabic (RTL), French and English; cash on delivery and shipping to all 58 wilayas.
+- **One person, whole stack:** Laravel and Go on the server, Flutter on mobile, Vue and React on the web, Linux behind Nginx and Cloudflare.
+
+## Products I've built and run
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [Wasmou](https://wasmou.net)
+B2B wholesale platform for game top-ups, gift cards and digital subscriptions. Resellers buy from one wallet and sell in their own store, by hand or through a REST API with automatic delivery.
+
+`Laravel` `REST API` `WooCommerce` `EN · AR · FR`
+
+</td>
+<td width="50%" valign="top">
+
+#### [DJORIDE](https://djoride.app)
+Ride-hailing, food and parcel delivery, mobile top-ups and the DJOCASH wallet in Oran and Mostaganem. Customer, driver and merchant apps on a real-time dispatch backend.
+
+`Flutter` `Laravel` `Real-time` `iOS + Android`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [PhonifyDZ](https://www.phonifydz.com)
+Mobile top-up and digital services platform for retailers and wholesalers across Algeria.
+
+`Laravel` `Fintech` `API`
+
+</td>
+<td width="50%" valign="top">
+
+#### [InfinityPay](https://www.dzairverse.com/portfolio/infinitypayapp)
+Payment processing platform that helps Algerian merchants accept and manage payments.
+
+`Laravel` `Payments` `Multi-tenant`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Yotech+](https://yotechplus.com)
+Online store for the Yotech+ shop in Mostaganem: computers, gaming and accessories, delivered to all 58 wilayas, with its own back office.
+
+`Laravel` `Filament` `E-commerce`
+
+</td>
+<td width="50%" valign="top">
+
+#### [Bazary](https://bazary.shop)
+Consumer electronics store for phones, laptops and gaming, paid cash on delivery across Algeria.
+
+`Laravel` `PWA` `E-commerce`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Essayad](https://essayad.dzairverse.com)
+Free live fishing forecast for the Algerian coast, built on live sea data.
+
+`Laravel` `Vue` `PWA`
+
+</td>
+<td width="50%" valign="top">
+
+#### [Center Star Jijel](https://centerstarjijel.com)
+Storefront for a Jijel beauty retailer selling professional hair and skin care appliances.
+
+`Laravel` `Arabic / RTL` `E-commerce`
+
+</td>
+</tr>
+</table>
+
+## Open source
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [ocpay-php-sdk](https://github.com/yxxhixx/ocpay-php-sdk) | PHP SDK for the OneClickDz OCPay payment gateway, published on [Packagist](https://packagist.org/packages/oneclickdz/ocpay-php-sdk) | PHP 8.1, Guzzle |
+| [wasmou-for-woocommerce](https://github.com/yxxhixx/wasmou-for-woocommerce) | WordPress plugin that imports the Wasmou catalogue into WooCommerce with automatic prices, stock and delivery | PHP, WordPress |
+| [wasmou-wholesale-b2b](https://github.com/yxxhixx/wasmou-wholesale-b2b) | Reseller guide to Wasmou in English, Arabic and French | Docs |
+| [wasmou-docs](https://github.com/yxxhixx/wasmou-docs) | Source of the [Wasmou API documentation](https://wasmou.mintlify.app) | MDX, OpenAPI |
+| [Islamic-Telegram-Bot](https://github.com/yxxhixx/Islamic-Telegram-Bot) | Telegram bot that sends daily prayer times and adhkar, built with my students | Python |
+| [til](https://github.com/yxxhixx/til) | Short, practical notes from day-to-day work | Markdown |
+
+## Stack
+
+<table>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=laravel,php,go,python,nodejs" height="40" alt="Laravel, PHP, Go, Python, Node.js"></td>
+<td>Filament · Livewire · Inertia · Reverb · REST APIs · queues</td>
+</tr>
+<tr>
+<td><b>Web</b></td>
+<td><img src="https://skillicons.dev/icons?i=vue,react,nextjs,ts,tailwind,vite" height="40" alt="Vue, React, Next.js, TypeScript, Tailwind CSS, Vite"></td>
+<td>Multilingual sites with Arabic RTL</td>
+</tr>
+<tr>
+<td><b>Mobile</b></td>
+<td><img src="https://skillicons.dev/icons?i=flutter,dart,swift" height="40" alt="Flutter, Dart, Swift"></td>
+<td>iOS and Android apps through App Store and Google Play release</td>
+</tr>
+<tr>
+<td><b>Data</b></td>
+<td><img src="https://skillicons.dev/icons?i=mysql,redis,sqlite" height="40" alt="MySQL, Redis, SQLite"></td>
+<td>Ledgers, wallets and reporting</td>
+</tr>
+<tr>
+<td><b>Infra</b></td>
+<td><img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,firebase,githubactions,git" height="40" alt="Linux, Nginx, Cloudflare, Firebase, GitHub Actions, Git"></td>
+<td>Ubuntu servers, backups, monitoring, push notifications</td>
+</tr>
+</table>
+
+Also: Telegram commerce bots, WhatsApp flows, scrapers and AI tooling.
+
+## How I work
+
+1. **Scope.** A written scope with cost and timeline before any code.
+2. **Build.** Short cycles on a staging environment you can open at any time.
+3. **Ship.** Servers, domains, SSL, store submissions and data migration handled.
+4. **Operate.** Monitoring, backups, security patches and new features after launch.
+
 ---
 
-### 🧠 About Me  
-- 👀 I’m interested in **sleeping** (preferably during meetings 😴)  
-- 🌱 Currently learning **how to make money while sleeping**  
-- 💞️ Seeking **redemption... and maybe a good pillow**  
-- 🌐 Check my portfolio → [DZAIRVERSE.com](https://DZAIRVERSE.com)
-
----
-
-## 🧰 Languages & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yxxhixx&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Stats"/>
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yxxhixx&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yxxhixx&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
----
-
-## 🌍 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/seddikouali" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:yahiaseddikouali@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://dzairverse.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Dzairverse.com-blue?style=for-the-badge" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yxxhixx&label=Profile%20views&color=blueviolet&style=flat-square" alt="profile views"/>
-  <img src="https://badgen.net/badge/Made%20with%20❤️/by%20Yxxhixx/orange" alt="Made with love"/>
-</p>
-
----
-
-<p align="center">
-  <i>“Code, Sleep, Repeat.”</i>
+<p>
+  <b>Have a product to build or a system that needs fixing?</b>
+  Email <a href="mailto:yahiaseddikouali@gmail.com">yahiaseddikouali@gmail.com</a> or message me on <a href="https://www.linkedin.com/in/seddikouali">LinkedIn</a>.
 </p>
