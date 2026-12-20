@@ -110,28 +110,23 @@ Storefront for a Jijel beauty retailer selling professional hair and skin care a
 <table>
 <tr>
 <td><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=laravel,php,go,python,nodejs" height="40" alt="Laravel, PHP, Go, Python, Node.js"></td>
-<td>Filament · Livewire · Inertia · Reverb · REST APIs · queues</td>
+<td><img src="https://skillicons.dev/icons?i=laravel,php,go,python,nodejs" width="204.8" height="36" alt="Laravel, PHP, Go, Python, Node.js"><br><sub>Filament · Livewire · Inertia · Reverb · REST APIs · queues</sub></td>
 </tr>
 <tr>
 <td><b>Web</b></td>
-<td><img src="https://skillicons.dev/icons?i=vue,react,nextjs,ts,tailwind,vite" height="40" alt="Vue, React, Next.js, TypeScript, Tailwind CSS, Vite"></td>
-<td>Multilingual sites with Arabic RTL</td>
+<td><img src="https://skillicons.dev/icons?i=vue,react,nextjs,ts,tailwind,vite" width="246.9" height="36" alt="Vue, React, Next.js, TypeScript, Tailwind CSS, Vite"><br><sub>Multilingual sites with Arabic RTL</sub></td>
 </tr>
 <tr>
 <td><b>Mobile</b></td>
-<td><img src="https://skillicons.dev/icons?i=flutter,dart,swift" height="40" alt="Flutter, Dart, Swift"></td>
-<td>iOS and Android apps through App Store and Google Play release</td>
+<td><img src="https://skillicons.dev/icons?i=flutter,dart,swift" width="120.4" height="36" alt="Flutter, Dart, Swift"><br><sub>iOS and Android apps through App Store and Google Play release</sub></td>
 </tr>
 <tr>
 <td><b>Data</b></td>
-<td><img src="https://skillicons.dev/icons?i=mysql,redis,sqlite" height="40" alt="MySQL, Redis, SQLite"></td>
-<td>Ledgers, wallets and reporting</td>
+<td><img src="https://skillicons.dev/icons?i=mysql,redis,sqlite" width="120.4" height="36" alt="MySQL, Redis, SQLite"><br><sub>Ledgers, wallets and reporting</sub></td>
 </tr>
 <tr>
 <td><b>Infra</b></td>
-<td><img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,firebase,githubactions,git" height="40" alt="Linux, Nginx, Cloudflare, Firebase, GitHub Actions, Git"></td>
-<td>Ubuntu servers, backups, monitoring, push notifications</td>
+<td><img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,firebase,githubactions,git" width="246.9" height="36" alt="Linux, Nginx, Cloudflare, Firebase, GitHub Actions, Git"><br><sub>Ubuntu servers, backups, monitoring, push notifications</sub></td>
 </tr>
 </table>
 
