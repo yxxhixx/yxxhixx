@@ -6,7 +6,7 @@
 <p>
   <a href="https://www.dzairverse.com"><img src="https://img.shields.io/badge/dzairverse.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: dzairverse.com"></a>
   <a href="https://www.linkedin.com/in/seddikouali"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:yahiaseddikouali@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:support@wasmou.net"><img src="https://img.shields.io/badge/Email-0A0A0A?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Open_to-new_projects-1C75F7?style=flat-square" alt="Open to new projects">
 </p>
 
@@ -101,7 +101,7 @@ Storefront for a Jijel beauty retailer selling professional hair and skin care a
 | [ocpay-php-sdk](https://github.com/yxxhixx/ocpay-php-sdk) | PHP SDK for the OneClickDz OCPay payment gateway, published on [Packagist](https://packagist.org/packages/oneclickdz/ocpay-php-sdk) | PHP 8.1, Guzzle |
 | [wasmou-for-woocommerce](https://github.com/yxxhixx/wasmou-for-woocommerce) | WordPress plugin that imports the Wasmou catalogue into WooCommerce with automatic prices, stock and delivery | PHP, WordPress |
 | [wasmou-wholesale-b2b](https://github.com/yxxhixx/wasmou-wholesale-b2b) | Reseller guide to Wasmou in English, Arabic and French | Docs |
-| [wasmou-docs](https://github.com/yxxhixx/wasmou-docs) | Source of the [Wasmou API documentation](https://wasmou.mintlify.app) | MDX, OpenAPI |
+| [wasmou-docs](https://github.com/yxxhixx/wasmou-docs) | Source of the [Wasmou API documentation](https://gateway.wasmou.net) | MDX, OpenAPI |
 | [Islamic-Telegram-Bot](https://github.com/yxxhixx/Islamic-Telegram-Bot) | Telegram bot that sends daily prayer times and adhkar, built with my students | Python |
 | [til](https://github.com/yxxhixx/til) | Short, practical notes from day-to-day work | Markdown |
 
@@ -143,5 +143,5 @@ Also: Telegram commerce bots, WhatsApp flows, scrapers and AI tooling.
 
 <p>
   <b>Have a product to build or a system that needs fixing?</b>
-  Email <a href="mailto:yahiaseddikouali@gmail.com">yahiaseddikouali@gmail.com</a> or message me on <a href="https://www.linkedin.com/in/seddikouali">LinkedIn</a>.
+  Email <a href="mailto:support@wasmou.net">support@wasmou.net</a> or message me on <a href="https://www.linkedin.com/in/seddikouali">LinkedIn</a>.
 </p>
